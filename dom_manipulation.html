@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DOM Manipulation Q1 to Q10</title><link rel="stylesheet" href="style.css"></head>
+<body>
+    <main class="container">
+
+    <header>
+        <h1>DOM Manipulation : Q1 to Q10</h1>
+        <p>Test each compulsory DOM exercise using the buttons below.</p>
+    </header>
+
+    <section class="panel exercise">
+        <h2>Q1. Change Text</h2>
+        <h3 id="welcomeHeading">Welcome to My Website</h3>
+        <button id="changeTextBtn">Change Text</button>
+    </section>
+    <section class="panel exercise">
+        <h2>Q2. Change Background Color</h2>
+        <p id="colorParagraph">Click a button to change this paragraph's background colour.</p>
+        <button id="redBtn">Red</button>
+        <button id="greenBtn">Green</button>
+        <button id="blueBtn">Blue</button>
+    </section>
+    <section class="panel exercise">
+        <h2>Q3. Show and Hide Password</h2>
+        <label>Username <input type="text" placeholder="Username"></label>
+        <br>
+        <label>Password <input id="password" type="password" placeholder="Password"></label>
+        <button id="togglePasswordBtn">Show Password</button>
+    </section>
+    <section class="panel exercise">
+        <h2>Q4. Display User Input</h2>
+        <input id="studentName" placeholder="Enter student's name">
+        <button id="submitNameBtn">Submit</button>
+        <p id="greetingOutput"></p>
+    </section>
+    <section class="panel exercise">
+        <h2>Q5. Simple Counter</h2>
+        <h3>Count: <span id="countDisplay">0</span></h3>
+        <button id="incrementBtn">Increment</button>
+        <button id="decrementBtn">Decrement</button>
+        <button id="resetBtn">Reset</button>
+    </section>
+    <section class="panel exercise">
+        <h2>Q6. Change Image</h2>
+        <p class="note">Cat and dog emoji are used as local visual substitutes, so image files are not required.</p>
+        <img id="animalImage" alt="Cat image" width="180" height="140" style="object-fit:contain">
+        <button id="changeImageBtn">Change Image</button>
+    </section>
+    <section class="panel exercise">
+        <h2>Q7. Add New Items to a List</h2>
+        <input id="newItemInput" placeholder="Enter an item">
+        <button id="addItemBtn">Add Item</button>
+        <ul id="itemList"></ul>
+        <p id="listMessage"></p>
+    </section>
+    <section class="panel exercise">
+        <h2>Q8. Remove an Element from a List</h2>
+        <ul id="studentList">
+            <li>Ram</li>
+            <li>Sita</li>
+            <li>Hari</li>
+            <li>Gita</li>
+            <li>John</li>
+        </ul>
+        <button id="removeStudentBtn">Remove Last Student</button>
+        <p id="removeMessage"></p>
+    </section>
+    <section class="panel exercise">
+        <h2>Q9. Simple Form Validation</h2>
+        <form id="registrationForm" novalidate>
+        <label>Name
+            <br>
+            <input id="regName" type="text"></label>
+            <br>
+            <label>Email<br>
+                <input id="regEmail" type="text"></label>
+                <br>
+            <label>Password<br>
+                <input id="regPassword" type="password"></label>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="validationMessage" aria-live="polite"></p>
+    </section>
+    <section class="panel exercise">
+        <h2 id="domHeading">Q10. JavaScript DOM</h2>
+        <p id="styledParagraph">This paragraph will be styled when you click the button.</p>
+        <button id="applyStyleBtn">Apply Styling</button>
+    </section>
+    </main>
+    <script src="dom_manipulation.js"></script>
+</body>
+</html>
