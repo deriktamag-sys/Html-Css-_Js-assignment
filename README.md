@@ -28,5 +28,3 @@ The array and object sections use `prompt()` where the assignment asks for user 
 
 The four Q11 scenario-based bonus challenges are optional and have not been included.
 
-## GitHub
-No GitHub repository has been created. Upload the files in this folder to the main directory of your own public repository, using the exact repository name required by your instructor.
