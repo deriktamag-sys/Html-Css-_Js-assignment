@@ -26,5 +26,5 @@ The array and object sections use `prompt()` where the assignment asks for user 
 - Functions: Q1–Q10 — complete
 - DOM Manipulation: Q1–Q10 — complete
 
-The four Q11 scenario-based bonus challenges are optional and have not been included.
+The four Q11 scenario-based bonus challenges are optional so, i haven't done.
 
